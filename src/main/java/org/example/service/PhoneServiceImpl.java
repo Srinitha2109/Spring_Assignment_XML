@@ -9,7 +9,7 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-@Component
+//@Component
 public class PhoneServiceImpl implements PhoneService {
     PhoneDao phoneDao;
 
